@@ -159,7 +159,7 @@ export default function Website() {
             <div className="flex items-center gap-6 text-sm font-medium text-gray-300">
               <a href="#services" className="hover:text-white transition-colors hover:text-[#D4AF37]">Services</a>
               <a href="#work" className="hover:text-white transition-colors hover:text-[#D4AF37]">Work</a>
-              <a href="#about" className="hover:text-white transition-colors hover:text-[#D4AF37]">About</a>
+              <a href="#pricing" className="hover:text-white transition-colors hover:text-[#D4AF37]">Pricing</a>
               <a href="#contact" className="hover:text-white transition-colors hover:text-[#D4AF37]">Contact</a>
             </div>
             <a 
@@ -423,6 +423,79 @@ export default function Website() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing Section */}
+      <section id="pricing" className="py-32 relative bg-[#02040d]">
+        <div className="max-w-5xl mx-auto px-6 md:px-12">
+          <div className="text-center mb-16">
+            <h2 className="text-[#5B3FF8] font-mono tracking-widest text-sm mb-4 uppercase">Simple Pricing</h2>
+            <p className="text-4xl md:text-5xl font-bold leading-tight mb-6">Premium Web Design,<br />One Transparent Fee</p>
+            <p className="text-lg text-gray-300 max-w-2xl mx-auto font-light">
+              Everything you need to launch a stunning, high-converting website. No hidden costs, no surprises—just world-class design.
+            </p>
+          </div>
+
+          <div className="relative group">
+            <div className="absolute -inset-1 bg-gradient-to-r from-[#5B3FF8] via-[#D4AF37] to-[#5B3FF8] rounded-[40px] opacity-75 blur-xl group-hover:opacity-100 transition-all duration-500"></div>
+            
+            <div className="relative glass-card rounded-[40px] p-12 md:p-16 text-center bg-[#0a0f2b]/80">
+              <div className="inline-block px-6 py-2 rounded-full bg-[#5B3FF8]/20 border border-[#5B3FF8]/40 mb-8">
+                <span className="text-[#D4AF37] font-semibold uppercase tracking-widest text-xs">Most Popular</span>
+              </div>
+              
+              <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">Complete Website Design</h3>
+              
+              <div className="mb-10">
+                <span className="text-6xl md:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#5B3FF8] to-[#D4AF37]">
+                  R5,000
+                </span>
+                <p className="text-gray-300 mt-3 text-lg">One-time investment • Unlimited revisions included</p>
+              </div>
+
+              <div className="space-y-4 mb-10 text-left max-w-2xl mx-auto">
+                <div className="flex items-start gap-4">
+                  <CheckCircle2 className="w-6 h-6 text-[#D4AF37] flex-shrink-0 mt-1" />
+                  <span className="text-gray-300 font-light">Bespoke website design tailored to your brand</span>
+                </div>
+                <div className="flex items-start gap-4">
+                  <CheckCircle2 className="w-6 h-6 text-[#D4AF37] flex-shrink-0 mt-1" />
+                  <span className="text-gray-300 font-light">Full responsive design (mobile, tablet, desktop)</span>
+                </div>
+                <div className="flex items-start gap-4">
+                  <CheckCircle2 className="w-6 h-6 text-[#D4AF37] flex-shrink-0 mt-1" />
+                  <span className="text-gray-300 font-light">SEO optimization and performance tuning</span>
+                </div>
+                <div className="flex items-start gap-4">
+                  <CheckCircle2 className="w-6 h-6 text-[#D4AF37] flex-shrink-0 mt-1" />
+                  <span className="text-gray-300 font-light">Conversion optimization and analytics setup</span>
+                </div>
+                <div className="flex items-start gap-4">
+                  <CheckCircle2 className="w-6 h-6 text-[#D4AF37] flex-shrink-0 mt-1" />
+                  <span className="text-gray-300 font-light">3 months of free support and maintenance</span>
+                </div>
+                <div className="flex items-start gap-4">
+                  <CheckCircle2 className="w-6 h-6 text-[#D4AF37] flex-shrink-0 mt-1" />
+                  <span className="text-gray-300 font-light">Content management system (CMS) integration</span>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <button className="bg-gradient-to-r from-[#5B3FF8] to-[#D4AF37] text-white px-8 py-4 rounded-full font-bold transition-transform hover:scale-105 button-glow flex items-center justify-center gap-2">
+                  Get Started Now
+                  <ArrowRight className="w-5 h-5" />
+                </button>
+                <button className="glass-card text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-colors border border-white/20">
+                  Schedule Consultation
+                </button>
+              </div>
+
+              <p className="text-gray-400 text-sm mt-8 font-light">
+                Ready to transform your digital presence? Let's create something extraordinary together.
+              </p>
+            </div>
           </div>
         </div>
       </section>
