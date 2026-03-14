@@ -500,6 +500,61 @@ export default function Website() {
         </div>
       </section>
 
+      {/* Why You Win Section */}
+      <section className="py-32 relative bg-[#050A1F]">
+        <div className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="text-center mb-20">
+            <h2 className="text-[#D4AF37] font-mono tracking-widest text-sm mb-4 uppercase">The Real Value</h2>
+            <p className="text-4xl md:text-5xl font-bold leading-tight">What You Really Win</p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              {
+                icon: "💰",
+                title: "R5,000 Once-Off",
+                desc: "Complete website built, delivered, and live. No additional markup or hidden fees ever."
+              },
+              {
+                icon: "🌐",
+                title: "1 Year Free Domain",
+                desc: "Your premium domain registered and included for 12 months with zero additional cost."
+              },
+              {
+                icon: "🔧",
+                title: "1 Month Free Maintenance",
+                desc: "Post-launch support and minor tweaks covered for a full month after your site goes live."
+              },
+              {
+                icon: "🚀",
+                title: "No Hosting Fees",
+                desc: "We configure and optimize your hosting. No recurring hosting charges billed by us."
+              }
+            ].map((item, i) => (
+              <div key={i} className="group relative">
+                <div className="glass-card p-8 rounded-3xl h-full flex flex-col items-center text-center hover:bg-white/8 transition-all duration-300">
+                  <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300">{item.icon}</div>
+                  <h3 className="text-xl font-bold text-white mb-4">{item.title}</h3>
+                  <p className="text-gray-300 font-light leading-relaxed text-sm">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-20 p-12 rounded-3xl bg-gradient-to-r from-[#5B3FF8]/10 via-transparent to-[#D4AF37]/10 border border-[#5B3FF8]/30">
+            <div className="text-center max-w-3xl mx-auto">
+              <p className="text-gray-300 text-lg font-light mb-6">
+                That's <span className="text-[#D4AF37] font-bold">R5,000 total</span> for a fully functional, beautifully designed website with <span className="text-white font-semibold">a year of domain registration and a month of free support</span>. 
+                No hosting bills from us. No surprise costs. Ever.
+              </p>
+              <p className="text-sm text-gray-400 font-light">
+                Most agencies charge this much just for design mockups. We deliver the entire website, live and ready to convert.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-32 relative">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
